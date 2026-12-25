@@ -1,0 +1,281 @@
+/* Small adjustments for native controls on the original game artwork. */
+#tabsnavi h2 {
+    font: inherit;
+    font-weight: bold;
+    margin: 0;
+}
+
+#searchBox {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+#submitSearch,
+#highscoreTable button {
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+}
+
+#submitSearch {
+    padding-inline: 10px;
+    min-block-size: 24px;
+    border: 1px solid #775338;
+    background: linear-gradient(#dac399, #ab8560);
+    color: #2c170f;
+    font: inherit;
+}
+
+#highscoreOffset {
+    appearance: none;
+    inline-size: 115px;
+    block-size: 24px;
+    padding-inline: 8px 25px;
+    border: 0;
+    background: url("img/widget_sprites.png") no-repeat 0 -422px;
+    color: #24170e;
+    font: 12px Arial, sans-serif;
+}
+
+#highscoreTable button {
+    min-block-size: 24px;
+}
+
+#highscoreTable .name-text {
+    display: inline-block;
+    max-inline-size: 245px;
+    overflow: clip;
+    text-overflow: ellipsis;
+    vertical-align: middle;
+}
+
+#highscoreTable .playerName {
+    text-align: start;
+}
+
+#highscoreTable .quickAttack {
+    cursor: default;
+}
+
+/* Searched knight: a quiet marker, a slightly lighter row inside a thin brown frame. */
+#highscoreTable .is-found {
+    outline: 1px solid #7a4a22;
+    outline-offset: -1px;
+}
+
+#highscoreTable .is-found td {
+    background: #f1e2bb;
+}
+
+#highscoreTable .is-found .name-text {
+    font-weight: bold;
+}
+
+#highscoreTable tbody[hidden],
+#ranking-status:empty {
+    display: none;
+}
+
+#ranking-status {
+    padding-block: 8px;
+    text-align: center;
+}
+
+#mainContent :focus-visible {
+    outline: 2px solid #4d2914;
+    outline-offset: 1px;
+}
+
+#mainContent button:active {
+    filter: brightness(.85);
+}
+
+/* Global list: server tag before each name, site note. */
+
+/* Flag in the column where the game shows the karma icon. */
+/* The drawn tile sits about 2px right of the cell's own box, so the flag is pushed over to match. */
+#highscoreTable td.highscore02 {
+    padding-inline: 4px 0;
+    line-height: 0;
+}
+
+#highscoreTable .flag,
+#search-suggest .flag {
+    flex: none;
+    inline-size: 18px;
+    block-size: 12px;
+    box-shadow: 0 0 0 1px #4d3520, 0 1px 2px rgb(0 0 0 / .45);
+}
+
+/* Name cell: server tag on the left, name centred in the rest. */
+#highscoreTable .name-wrap {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding-inline: 4px 6px;
+}
+
+#highscoreTable .name-text {
+    flex: 1;
+    min-inline-size: 0;
+    max-inline-size: none;
+    white-space: nowrap;
+    text-align: center;
+}
+
+#highscoreTable .server-tag,
+#highscoreTable .server-head {
+    flex: none;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: .3px;
+    color: #6b4a2b;
+}
+
+#highscoreTable .server-tag {
+    inline-size: 34px;
+    text-align: start;
+}
+
+#highscoreTable .name-head {
+    position: relative;
+    text-indent: 20px;
+}
+
+#highscoreTable .server-head {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 4px;
+    align-content: center;
+    text-indent: 0;
+    text-transform: uppercase;
+    color: #52351e;
+}
+
+/* Search suggestions: a parchment drop-down under the name box. */
+#searchBox .fieldBorder {
+    position: relative;
+}
+
+#search-suggest {
+    position: absolute;
+    inset-block-start: calc(100% + 3px);
+    inset-inline-end: -1px;
+    z-index: 30;
+    inline-size: 340px;
+    max-block-size: 264px;
+    overflow-y: auto;
+    list-style: none;
+    border: 1px solid #5a3a22;
+    background: #e9d8b3;
+    box-shadow: inset 0 0 0 1px #f4e7c8, 0 3px 7px rgb(49 28 14 / .38);
+    color: #4f2512;
+    font-size: 12px;
+    text-align: start;
+}
+
+#search-suggest[hidden] {
+    display: none;
+}
+
+#search-suggest li {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-block-size: 26px;
+    padding-inline: 7px;
+    border-block-end: 1px solid #d9c49a;
+    cursor: pointer;
+}
+
+#search-suggest li:last-child {
+    border-block-end: 0;
+}
+
+#search-suggest li[aria-selected="true"] {
+    background: linear-gradient(#f2dca5, #dcb46b);
+    box-shadow: inset 3px 0 #85502b;
+    color: #2a1206;
+}
+
+#search-suggest .suggest-rank {
+    flex: none;
+    inline-size: 30px;
+    font-size: 11px;
+    color: #7a5a3a;
+}
+
+#search-suggest .suggest-name {
+    flex: 1;
+    min-inline-size: 0;
+    overflow: clip;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+#search-suggest .suggest-server {
+    flex: none;
+    inline-size: 34px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: .3px;
+    color: #6b4a2b;
+}
+
+#search-suggest .suggest-empty {
+    justify-content: center;
+    font-style: italic;
+    color: #7a5a3a;
+    cursor: default;
+}
+
+/* One empty line above the date, as if Enter were pressed before it. */
+#updated {
+    padding-block: calc(8px + 1lh) 2px;
+    text-align: center;
+    font-size: 11px;
+    color: #6b4a2b;
+}
+
+/* Keep the game's own column widths, so every cell sits exactly on its tile of the row artwork. */
+#highscoreTable {
+    table-layout: fixed;
+}
+
+#highscoreTable .name-text.is-tight {
+    font-size: 11px;
+    letter-spacing: -.2px;
+}
+
+#highscoreTable .name-text.is-tighter {
+    font-size: 10px;
+    letter-spacing: -.3px;
+}
+
+/* "Next update" clock: dark brown with a thin bronze edge, tied to the frame art around it. */
+div#paymentPromo {
+    background: linear-gradient(#3b2a1b, #1b130e);
+    box-shadow: inset 0 0 0 1px #88663e, 0 1px 3px rgb(0 0 0 / .45);
+    border-radius: 2px;
+}
+
+/* Experience orb always full: its dark cover is taken away (the life orb's cover is set by the clock). */
+#header .points .level #levelMeter {
+    height: 0;
+}
+
+/* Fan note: directly under the copyright, same font and size; the two lines move up a little
+   so both sit above the gold line; the links stay exactly where they were. */
+.twoColFixLtHdr #footer {
+    padding-top: 31px;
+}
+
+#footer .fun {
+    display: block;
+    line-height: 15px;
+}
+
+#footer address {
+    top: 40px;
+}

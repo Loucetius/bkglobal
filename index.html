@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>BKGlobal</title>
+<meta name="description" content="BKGlobal · Hall of Champions: the mightiest knights of every realm, in one ranking.">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="img/site/icon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="img/site/icon-16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/site/icon-192.png">
+<link rel="apple-touch-icon" href="img/site/icon-180.png">
+<meta property="og:title" content="BKGlobal · Hall of Champions">
+<meta property="og:description" content="The mightiest knights of every realm, in one ranking.">
+<meta property="og:image" content="https://bkglobal.loucetius.dev/img/site/icon-192.png">
+<meta name="theme-color" content="#1b1917">
+<link rel="stylesheet" href="app.css">
+<script defer src="data.js"></script>
+<script defer src="app.js"></script>
+<script defer src="versions.js"></script>
+<script defer src="hover.js"></script>
+</head>
+<body data-theme="l3">
+
+
+<div class="scene">
+    <header class="hall">
+        <div class="beam" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="pennant" aria-hidden="true"></div>
+        <div class="crest"><img class="logo" src="img/logo.jpg" alt="BKGlobal" width="720" height="720"></div>
+        <p class="mast-title" aria-hidden="true">Hall of Champions</p>
+        <p class="hall-tag">The mightiest knights of every realm</p>
+        <div class="seat" id="seat-head"></div>
+    </header>
+
+    <main class="frame">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <i class="roller top"></i><i class="roller bottom"></i>
+        <div class="sheet">
+            <i class="gilt tl"></i><i class="gilt tr"></i><i class="gilt bl"></i><i class="gilt br"></i>
+            <i class="bookmark"></i>
+            <div class="ribbon"><h1>Hall of Champions</h1></div>
+            <div class="seat" id="seat-tag"></div>
+
+            <div class="toolbar">
+                <div class="tools">
+                    <button type="button" id="prev" aria-label="Previous page">&lsaquo;</button>
+                    <select id="pager" aria-label="Rank range"></select>
+                    <button type="button" id="next" aria-label="Next page">&rsaquo;</button>
+                </div>
+                <div class="seat" id="seat-clock">
+                    <p class="clock" title="Next ranking update">
+                        <svg class="potion" viewBox="0 0 24 30" aria-hidden="true">
+                            <clipPath id="flask"><path d="M9.5 3h5v7.2c3.9 1.4 6.5 4.8 6.5 8.9 0 5-4 8.9-9 8.9s-9-3.900-9-8.900c0-4.100 2.600-7.500 6.500-8.900z"/></clipPath>
+                            <g clip-path="url(#flask)">
+                                <rect class="potion-glass" width="24" height="30"/>
+                                <rect class="potion-liquid" y="8" width="24" height="22"/>
+                                <rect class="potion-shine" x="5" y="13" width="2.500" height="9" rx="1.200"/>
+                            </g>
+                            <path class="potion-edge" d="M9.5 3h5v7.2c3.9 1.4 6.5 4.8 6.5 8.9 0 5-4 8.9-9 8.9s-9-3.900-9-8.900c0-4.100 2.600-7.500 6.500-8.900z"/>
+                            <rect class="potion-cork" x="8.500" y="0.500" width="7" height="3.500" rx="1"/>
+                        </svg>
+                        <span class="clock-label">Next update</span>
+                        <b class="clock-date" id="next-date"></b>
+                        <span class="clock-boxes"><b id="cd-h">00</b><b id="cd-m">00</b><b id="cd-s">00</b></span>
+                    </p>
+                </div>
+                <div class="seat" id="seat-search">
+                    <form class="search" id="searchBox" autocomplete="off">
+                        <label for="searchUser">Find a knight</label>
+                        <div class="search-field">
+                            <input id="searchUser" maxlength="54" placeholder="Seek a knight by name" role="combobox"
+                                   aria-autocomplete="list" aria-expanded="false" aria-controls="suggest">
+                            <button type="submit">Search</button>
+                            <ul id="suggest" role="listbox" aria-label="Matching players" hidden></ul>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <p id="status" role="status"></p>
+
+            <div class="rows-head row" id="rows-head">
+                <span class="c-rank">#</span>
+                <span class="c-flag">Server</span>
+                <span class="c-name">Name</span>
+                <button type="button" class="c-level" data-sort="level">Level</button>
+                <button type="button" class="c-loot" data-sort="loot">Loot</button>
+                <button type="button" class="c-fights" data-sort="fights">Fights</button>
+                <button type="button" class="c-win" data-sort="win">Wins</button>
+                <button type="button" class="c-lose" data-sort="lose">Losses</button>
+            </div>
+            <ol class="rows" id="rows"></ol>
+            <ol class="podium" id="podium" hidden></ol>
+            <p class="updated" id="updated"></p>
+        </div>
+    </main>
+
+</div>
+
+</body>
+</html>

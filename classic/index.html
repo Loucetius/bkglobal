@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>BKGlobal</title>
+<meta name="description" content="BattleKnight global player ranking: the top knights of every server in one list.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="img/site/icon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="img/site/icon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="img/site/icon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/site/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/site/icon-180.png">
+<link rel="stylesheet" href="original.css">
+<link rel="stylesheet" href="ranking.css">
+<script defer src="data.js"></script>
+<script defer src="ranking.js"></script>
+</head>
+<body class="twoColFixLtHdr charMaleGood6 good ">
+                <div id="networkBar"></div>
+        <div class="bg stage03">
+            <div id="container">
+                <div id="header" inert>
+                    <div id="headerBG">
+
+                    </div>
+                    <ul id="topLinks">
+                        <li class="helpLink">
+                            <a id="helpLink" class="toolTip">Rules</a>
+                        </li>
+                        <li class="settingsLink">
+                            <a id="settingsLink" class="toolTip">Settings</a>
+                        </li>
+                        <li class="forumLink">
+                            <a id="forumLink" class="toolTip">Forum</a>
+                        </li>
+                        <li class="supportLink">
+                            <a id="supportLink" class="toolTip">Support</a>
+                        </li>
+                                                <li class="logoutLink">
+                            <a id="logoutLink" class="toolTip">Logout</a>
+                        </li>
+                                            </ul>
+                    <ul id="topPotions">
+                    </ul>
+                    <div id="topPotionPopup" class="hidden">
+                        <div id="popupTitle" class="title"></div>
+                        <div id="popupContent" class="content">
+                            <br/>
+                            <span class="iconSilver"></span><span class="cost"></span>
+                            <span class="iconRuby"></span><span class="cost"></span>
+                        </div>
+                        <div class="potionCooldown hidden volatile">
+                            <span class="timerText">
+                                Cooldown: <span class="timer"></span>
+                            </span>
+                        </div>
+                        <div class="commonBtnWrapper">
+                        </div>
+                    </div>
+
+                                        <div id="devLifeLevelBar" class="points avatarDrop">
+                        <a>
+                            <span id="life" class="life mediumToolTip">
+                                <span id="lifeMeter"></span>
+                                <span class="count" id="lifeCount">
+21475</span>
+                            </span>
+                        </a>
+                        <div id="level" class="level mediumToolTip">
+                            <div id="levelMeter"></div>
+                            <span class="count" id="levelCount">
+188152</span>
+                        </div>
+                    </div>
+                    <div class="resources">
+                        <a>
+                            <div id="silver" class="rubies toolTip">
+                                <span class="count" id="silverCount">
+522151</span>
+                            </div>
+                        </a>
+                        <a class="bottomItem devPaymentSqueeze">
+                            <div id="rubies" class="silver toolTip">
+                                <span class="count" id="rubyCount">
+947</span>
+                            </div>
+                        </a>
+                    </div>
+                                        <a id="shieldNeutral" class="avatarDrop " ></a>
+                    <div id="userLevel">
+                        <span id="userLevelCount">
+193</span>
+
+                    </div>
+                    <div id="contentTitle">
+                        <h1>Global Ranking</h1>
+
+                    </div>
+                    <div id="paymentPromo" class="toolTip">
+    <h4><a>Next update:</a></h4>
+    <div id="countdown">
+        <a>
+            <span class="countdown_box" id="countdown_days">00</span>
+            <span class="countdown_separator">:</span>
+            <span class="countdown_box" id="countdown_hours">00</span>
+            <span class="countdown_separator">:</span>
+            <span class="countdown_box" id="countdown_minutes">00</span>
+            <span class="countdown_separator">:</span>
+            <span class="countdown_box" id="countdown_seconds">00</span>
+        </a>
+    </div>
+</div>
+
+                </div>
+                <div id="contentBackground">
+
+                    <div id="contentTop">
+
+                        <div id="contentBottom" class="clearfix">
+
+                            <div id="chainMail">
+
+                            </div>
+                            <div id="nav" inert>
+                                <ul >
+
+    <li class="toggler ">
+        <a id="navCharacter">Character<span id="devCountNewLootitems">5</span></a>
+            </li>
+
+    <li class="toggler ">
+        <a id="navJourney">World</a>
+            </li>
+
+    <li class="toggler ">
+        <a id="navTavern">Tavern</a>
+
+            </li>
+
+    <li class="toggler ">
+        <a id="navMarket">Marketplace</a>
+            </li>
+
+    <li class="toggler ">
+        <a id="navWork">Work</a>
+    </li>
+
+    <li class="toggler ">
+        <a id="navTournament">Tournament</a>
+            </li>
+
+    <li class="toggler ">
+        <a id="navOrder">Order</a>
+            </li>
+
+    <li class="toggler ">
+        <a id="navManor" class="">Manor</a>
+    </li>
+
+    <li class="toggler ">
+        <a id="navShop" class="">Shop</a>
+    </li>
+
+    <li class="toggler ">
+        <a id="navMessages">Messages</a>
+
+            </li>
+
+    <li class="toggler active">
+        <a id="navScores">Highscore</a>
+                <ul class="">
+           <li>
+                <a id="navScoresPlayer" class="active">Player ranking</a>
+            </li>
+            <li>
+                <a id="navScoresOrder" class="">Order ranking</a>
+            </li>
+                        <li>
+                <a id="navScoresEvent" class="eos-menu-highlight ">Event highscore</a>
+            </li>
+                    </ul>
+            </li>
+
+    <li id="rubyShop">
+
+        <a id="navRubyShop" class="bottomItem devPaymentSqueeze">
+            Ruby merchant        </a>
+        <a id="rubySpin" class="devPaymentSqueeze">
+        </a>
+            </li>
+</ul>
+
+                            </div>
+                            <div id="contentContainer">
+<main id="mainContent">
+    <br class="clearfloat">
+    <div class="paperTabs">
+        <div class="onetab" id="tabsnavi">
+            <ul class="clearfix">
+                <li class="static">
+                    <span class="tabLeft"></span>
+                    <span class="tabMiddle"><h2 id="ranking-title">Global Player Ranking</h2></span>
+                    <span class="tabRight"></span>
+                </li>
+            </ul>
+            <br>
+        </div>
+    </div>
+    <div class="paperContainer">
+        <div class="paperContainerInner">
+            <div class="commonBtnWrapper">
+                <div class="floatLeft" id="offsetSelect">
+                    <select id="highscoreOffset" class="styled" aria-label="Rank range" disabled></select>
+                </div>
+                <form class="floatRight" id="searchBox">
+                    <div class="fieldBorder short">
+                        <input class="textField" id="searchUser" maxlength="54" placeholder="Player name"
+                               aria-label="Player name" autocomplete="off" role="combobox" aria-expanded="false"
+                               aria-controls="search-suggest" aria-autocomplete="list" disabled>
+                        <ul id="search-suggest" role="listbox" aria-label="Matching players" hidden></ul>
+                    </div>
+                    <button type="submit" class="button boxed" id="submitSearch" disabled><span>Search</span></button>
+                </form>
+            </div>
+            <table id="highscoreTable" class="ordenTable" aria-labelledby="ranking-title">
+                <colgroup>
+                    <col class="highscore01">
+                    <col class="highscore02">
+                    <col class="highscore03 playerName">
+                    <col class="highscore04">
+                    <col class="highscore05">
+                    <col class="highscore06">
+                    <col class="highscore07">
+                    <col class="highscore08">
+                </colgroup>
+                <thead>
+                    <tr>
+                        <th scope="col" title="Rank">#</th>
+                        <th scope="col" aria-label="Country"></th>
+                        <th scope="col" class="name-head"><span class="server-head">Server</span>Name</th>
+                        <th scope="col"><button class="thIcon iconLevel" data-sort="level" title="Level" aria-label="Sort by level" disabled></button></th>
+                        <th scope="col" aria-sort="descending"><button class="thIcon iconBooty" data-sort="loot" title="Loot" aria-label="Sort by loot" disabled></button></th>
+                        <th scope="col"><button class="thIcon iconFights" data-sort="fights" title="Fights" aria-label="Sort by fights" disabled></button></th>
+                        <th scope="col"><button class="thIcon iconWins" data-sort="win" title="Victories" aria-label="Sort by victories" disabled></button></th>
+                        <th scope="col"><button class="thIcon iconLosses" data-sort="lose" title="Defeats" aria-label="Sort by defeats" disabled></button></th>
+                    </tr>
+                </thead>
+                <tbody id="rank-rows"></tbody>
+            </table>
+            <p id="ranking-status" role="status">Loading players…</p>
+            <p id="updated"></p>
+        </div>
+        <div id="charAttTableFooter"></div>
+    </div>
+</main>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="icon-list" inert>
+                                                <div id="premiumItem2" class="premiumItem icon-item mediumToolTip">
+                        <div id="premiumItemImg2"  class="item guards active">
+                            <div id="premiumOverlay2" class="radial-overlay"></div>
+                        </div>
+
+                        <div class="icon-content">
+                                <span id="premiumData2" class="active-premium-content days">
+                                        <span id="premiumDays2" class="premiumDays  mediumToolTip">
+                                            15</span>
+                                </span>
+                        </div>
+                    </div>
+                                            <div id="premiumItem6" class="premiumItem icon-item mediumToolTip">
+                        <div id="premiumItemImg6"  class="item healer active">
+                            <div id="premiumOverlay6" class="radial-overlay"></div>
+                        </div>
+
+                        <div class="icon-content">
+                                <span id="premiumData6" class="active-premium-content days">
+                                        <span id="premiumDays6" class="premiumDays  mediumToolTip">
+                                            20</span>
+                                </span>
+                        </div>
+                    </div>
+                                            <div id="premiumItem4" class="premiumItem icon-item mediumToolTip">
+                        <div id="premiumItemImg4"  class="item treasurer active">
+                            <div id="premiumOverlay4" class="radial-overlay"></div>
+                        </div>
+
+                        <div class="icon-content">
+                                <span id="premiumData4" class="active-premium-content days">
+                                        <span id="premiumDays4" class="premiumDays  mediumToolTip">
+                                            15</span>
+                                </span>
+                        </div>
+                    </div>
+                                            <div id="premiumItem1" class="premiumItem icon-item mediumToolTip">
+                        <div id="premiumItemImg1"  class="item royalty active">
+                            <div id="premiumOverlay1" class="radial-overlay"></div>
+                        </div>
+
+                        <div class="icon-content">
+                                <span id="premiumData1" class="active-premium-content days">
+                                        <span id="premiumDays1" class="premiumDays  mediumToolTip">
+                                            28</span>
+                                </span>
+                        </div>
+                    </div>
+                                            <div id="premiumItem5" class="premiumItem icon-item mediumToolTip">
+                        <div id="premiumItemImg5"  class="item comrade active">
+                            <div id="premiumOverlay5" class="radial-overlay"></div>
+                        </div>
+
+                        <div class="icon-content">
+                                <span id="premiumData5" class="active-premium-content days">
+                                        <span id="premiumDays5" class="premiumDays  mediumToolTip">
+                                            15</span>
+                                </span>
+                        </div>
+                    </div>
+                                            <div id="premiumItem3" class="premiumItem icon-item mediumToolTip">
+                        <div id="premiumItemImg3"  class="item trainer active">
+                            <div id="premiumOverlay3" class="radial-overlay"></div>
+                        </div>
+
+                        <div class="icon-content">
+                                <span id="premiumData3" class="active-premium-content days">
+                                        <span id="premiumDays3" class="premiumDays  mediumToolTip">
+                                            10</span>
+                                </span>
+                        </div>
+                    </div>
+                                    </div>
+                </div>
+                <div id="footer" inert>
+                    <div id="curtainFooter">
+                    </div>
+                    <span>&copy; 2006 Gameforge 4D GmbH.</span>
+                    <span class="fun">A fan page created just for fun. Not affiliated with Gameforge.</span>
+                    <address>
+                        <a>Imprint</a>
+                        <a>T&amp;Cs</a>
+                        <a>Privacy Policy</a>
+                        <a>Rules</a>
+                        <a>4.2.1-r6</a>
+                    </address>
+
+                </div>
+
+            </div>
+
+        </div>
+</body>
+</html>
